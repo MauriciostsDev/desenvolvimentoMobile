@@ -4,7 +4,18 @@
     "slug": "desenvolvimento-mobile",
     "version": "1.0.0",
     "sdkVersion": "49.0.0",
-    "platforms": ["ios", "android", "web"],
-    "orientation": "portrait"
+    "scheme": "desenvolvimentomobile",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "orientation": "portrait",
+    "android": {
+      "package": "com.mauriciostsdev.camerafronta"
+    },
+    "web": {
+      "bundler": "metro"
+    }
   }
 }
