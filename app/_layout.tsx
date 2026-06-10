@@ -1,13 +1,10 @@
 import { Stack } from 'expo-router';
+import { PaperProvider } from 'react-native-paper';
 
-export default function Layout() {
+export default function RootLayout() {
   return (
-    <Stack
-      screenOptions={{
-        headerStyle: { backgroundColor: '#1a1a2e' },
-        headerTintColor: '#e94560',
-        headerTitleStyle: { fontWeight: 'bold' },
-      }}
-    />
+    <PaperProvider>
+      <Stack screenOptions={{ headerShown: false }} />
+    </PaperProvider>
   );
 }
